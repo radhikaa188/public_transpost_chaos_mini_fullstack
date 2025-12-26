@@ -1,0 +1,6 @@
+first server.js for starting the server
+then app.js for setting the app
+then config ->db.js for connecting the mongo (call the function in the server.js)
+create the models
+set up the controller(what happen when api hits, so models are imported here for working)
+routes(apis/routes set up and it calls the controllers function)
